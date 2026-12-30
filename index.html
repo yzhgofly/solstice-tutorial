@@ -60,6 +60,8 @@
 <p>加完之后可以拖动弧段调整时刻，拖两端圆点或点 -15m / +15m 调时长。重要的日程双击弧段或点 ⚓ 锚定，锚定后，顺流归并不会移动它。</p>
 <h2>第三步：一键顺流归并，把碎片拼回整块</h2>
 <p>这是 SOLSTICE 最核心的操作，叫“顺流归并”（Cluster Flow）。</p>
+<figure><img id="merge-demo" alt="SOLSTICE 顺流归并演示：心流纯度从 43% 提升到 93%" style="max-width:100%;height:auto;border:1px solid #ddd;border-radius:8px"><figcaption>顺流归并演示（碎片陷阱预设）：心流纯度 43% → 93%，纯净心流 8h15m → 12h35m，碎片折损 -5h → -40m。</figcaption></figure>
+<script>fetch('solstice-merge-demo.gif.b64').then(r=>r.text()).then(t=>{const bin=atob(t.replace(/\s/g,''));const bytes=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);document.getElementById('merge-demo').src=URL.createObjectURL(new Blob([bytes],{type:'image/gif'}));});</script>
 <p>点一下，工具会保持所有 ⚓ 已锚定的日程固定不动，自动把没锁定的零碎会议和琐事聚拢到 13:30 起的午后低谷，把未锁定的深度创作放到 08:30 起的上午高峰，直接释放出整块心流时间。未锁定的深度创作和留白也会一起被重新安排。</p>
 <p>你不需要自己一个个挪，点一下就能看到星环上的金青弧变长、虚线死区变少。免费版每天可归并 1 次；想一天多次归并，开通 7 天免费试用或升级 Pro 后不限次数。切到“空白昼光”预设即可清空，也可随时恢复示例排期，还能导出 .ics 日历（免费版就能导出）。</p>
 <h2>第四步（桌面版）：让它常驻桌面守住心流</h2>
